@@ -1200,6 +1200,10 @@ article.product-card-item .add-to-cart.quick-add {
     max-width: fit-content;
 }
 
+.form-error[hidden] {
+    display: none;
+}
+
 .add-to-cart {
     margin-top: 10px;
     padding: 12px 24px;
