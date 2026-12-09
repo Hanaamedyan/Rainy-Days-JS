@@ -1,5 +1,5 @@
 // Renders a list of products in a grid, used on the home page and category pages.
-// quick add-to-cart. Configured per page via initProductList({ containerSelector, basePath, filterFn }).
+// quick add-to-cart. Configured per page via initProductList({ gridSelector, basePath }).
 
 import { fetchProducts } from "./api.js";
 import { showLoading, showError, createProductCard } from "./ui.js";
@@ -15,7 +15,6 @@ const PAGE_SIZE = 6;
  * @param {string} [options.countSelector] - CSS selector for the "showing X of Y products" count element.
  * @param {string} [options.loadMoreSelector] - CSS selector for the "Load more" button.
  * @param {"Male"|"Female"|null} [options.presetGender] - Locks the grid to one gender.
- * @param {string} [options.BasePath] - Relative path prefix to product/index.html
  */
 export async function initProductList({
   gridSelector,
@@ -66,7 +65,7 @@ export async function initProductList({
     const formData = filterForm ? new FormData(filterForm) : null;
     const gender = presetGender || formData?.get("gender") || "";
     const sort = formData?.get("sort") || "";
-    const onSaleOnly = formData?.get("onSale") == "on";
+    const onSaleOnly = formData?.get("onSale") === "on";
 
     filteredProducts = allProducts.filter((product) => {
       const matchesGender = !gender || product.gender === gender;
