@@ -66,7 +66,7 @@ export async function initProductList({
     const formData = filterForm ? new FormData(filterForm) : null;
     const gender = presetGender || formData?.get("gender") || "";
     const sort = formData?.get("sort") || "";
-    const onSaleOnly = formData?.get("onSale") == "on";
+    const onSaleOnly = formData?.get("onSale") === "on";
 
     filteredProducts = allProducts.filter((product) => {
       const matchesGender = !gender || product.gender === gender;
