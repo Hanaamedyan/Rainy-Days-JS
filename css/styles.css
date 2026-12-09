@@ -1235,6 +1235,16 @@ article.product-card-item .add-to-cart.quick-add {
     cursor: default;
 }
 
+.quick-size {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+}
+
 /* ------------------------ Cart & checkout ----------------- */
 
 .checkout-title {
