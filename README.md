@@ -1,55 +1,66 @@
-# Rainy-Days
+# Rainy Days - JavaScript 1
 
-An interactive online store for a rain jacket brand called Rainy Days, which was built foer the JavaScript 1 assignment. The site fetches data from the Rainy Days API and lets the user browse, filter, and purchase (simulated) rain jackets through a shopping basket. The visual design is based on an earlier Figma design and HTML/CSS completed in earlier course.
+![Rainy Days online store](images/readme-screenshot-js.jpg)
 
-## FIGMA links:
+An interactive online store for Rainy Days, a fictional rain jacket brand, built for the JavaScript 1 course at Noroff. Products are fectched from the Noroff Rainy Days API, and users can browse, filter and buy jackets through a working cart.
 
-**Desktop:**
-https://www.figma.com/proto/H6udUR9vtBRYTWFMeURFK5/DES-CA---Rainy-Days?page-id=0%3A1&node-id=1-3&p=f&viewport=756%2C247%2C0.31&t=Q5CHgodrQd3SNhvq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3
+## Description
 
-**Mobile:**
-https://www.figma.com/proto/H6udUR9vtBRYTWFMeURFK5/DES-CA---Rainy-Days?page-id=164%3A3370&node-id=164-3820&viewport=-382%2C-319%2C0.37&t=ZrfJk7noMA80AcIV-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=164%3A3820
+This project builds on my earlier HTML & CSS Rainy Days design and adds dynamic content and a full shopping flow with vanilla JavaScript.
 
-## Features:
+- Product listing fetched form the Rainy Days API
+- Product detail page loaded by product id, with size selection
+- Quick add to cart from the product list
+- Cart stored in `localStorage`, with quantity buttons, sizes and correct totals
+- Checkout and simulated order confirmation
+- Loading spinners and clear error messages
+- Accessible markup: skip link, visible focus states, `aria-live` and semantic headings
 
-- Dynamic product listing on homepage, fetched from Rainy Days API
-- Single product detail page with description, price, sale price, sizing and images
-- Add to cart from product list and product pages
-- Remove items and adjust quantities
-- Cart state persists across all pages using `localStorage`
-- Checkout page
-- Simulated order confirmation
-- Product filtering
-- Terms & Conditions and Privacy Policy pages
-- Acessible markup: skip link, visible focus states, `aria-live`, semantic headings
+### Improvements (Portfolio 1)
 
-## Live website:
+- **Quick add with size choice:** users can now choose a size on the product card instead of quick add defaulting to M
+- **Bug fix:** the size error message no longer stays visible after a size is chosen
+- **Code quality:** removed 26 unused images, added `.gitignore`, reused `formatPrice` from `ui.js`
 
-https://hanaamedyan.github.io/Rainy-Days-JS/
-
-## API:
-
-- Endpoint: https://v2.api.noroff.dev/rainy-days
-- Documentation: https://docs.noroff.dev/docs/v2/e-commerce/rainy-days
-
-## Resources:
+## Built with
 
 - HTML5
-- CSS (Flexbox)
-- Vanilla Javascript
-- Font Awesome for icons
-- W3C Markup Validation Service
-- WAVE Web Accessibility Evaluation Tool
+- CSS
+- Vanilla JavaScript
+- [Noroff Rainy Days API](https://docs.noroff.dev/docs/v2/e-commerce/rainy-days)
+- [Font Awesome for icons](https://fontawesome.com/)
 
-## Acknowledgements:
+## Getting started
 
-- Javascript 1 (FM1AIJ110)
-- HTML and CSS (FM1AIHC10) - course material
-- W3C Markup Validation Service
-- WAVE Web Accessibility Evaluation Tool
-- Font Awesome for icons
-- Rainy Days API by Noroff
+### Installing
 
-## AI usage:
+1. Clone the repo:
 
-AI assistance was used during this project's development. Full details are documentet in [`AI_LOG.md`](AI_LOG.md).
+```bash
+git clone https://github.com/Hanaamedyan/Rainy-Days-JS.git
+```
+
+2. No dependencies need to be installed.
+
+### Running
+
+The project uses ES modules, so it does need to run on a local server. Open the folder in VS Code and start it with the Liver Server extension.
+
+**Live site:** https://hanaamedyan.github.io/Rainy-Days-JS/
+
+## Contributing
+
+This is a school project and is not open for any contributions, but feedback is welcome. Open an issue if you spot a bug.
+
+## Contact
+
+[My GitHub profile](https://github.com/Hanaamedyan)
+
+[My LinkedIn page](https://www.linkedin.com/in/hana-amedyan-6b9b10234/)
+
+## Acknowledgements
+
+- Noroff course material: JavaScript 1 (FM1AIJ110) and HTML & CSS (FM1AIHC10)
+- Teacher feedback from the JS1 assessment, used for Portfolio 1 improvements
+- [Noroff API documentation](https://docs.noroff.dev/)
+- AI use is documented in [`AI_LOG.md`](AI_LOG.md)
