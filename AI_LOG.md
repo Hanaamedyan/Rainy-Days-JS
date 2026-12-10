@@ -197,3 +197,21 @@
   Purpose: Git
   Prompt: "How do I fix a failed git push when GitHub rejects my password?"
   Outcome: Walked through generating GitHub Tokens and using it in place of the account password.
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Planning Portfolio 1 improvements
+  Prompt: Pasted teacher feedback and asked which improvements were the most important to make
+  Outcome: A prioritised list based on the feedback
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Documenting improvement
+  Prompt: "Should I take any before and after screenshots?"
+  Outcome: Yes, I should show the improvements
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Add size dropdown on each product
+  Prompt: "Should I add a size dropdown for each product on the product list?"
+  Outcome: Recommended a dropdown for a cleaner look, and that I should also include an error message if a size is not chosen
